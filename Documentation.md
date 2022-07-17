@@ -1,6 +1,6 @@
 WAIT ! This does not really contain what you may be searching for, this partially contain the mod doc and info, but it also mainly contain MY OWN docs for modding, so custom docs for SMLHelper and/or QModManager, because there's no good doc...
 
-## CraftTree human readable important data
+# CraftTree human readable important data
 
 ### CraftTree.Type - ENUM
 * None
