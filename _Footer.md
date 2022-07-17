@@ -1,0 +1,1 @@
+If you're looking for the game information, check in the "Mod data" category, it contains everything.
