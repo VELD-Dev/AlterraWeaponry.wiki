@@ -90,3 +90,79 @@ No sub-folders, once again.
 ### PrecursorPart
 it would be insane a mod that allow you to custom Al-An [MAKE YOUR OWN AL-AN OMG]
 - Root
+
+# PDAEncyclopedia.EntryData
+
+### Kind
+* Encyclopedia - This is the basic category, a normal encyclopedia entry as when you scan or stuff.
+* Journal - This is like when you pick up PDAs on the ground etc...
+* TimeCapsule - Well.. It's in the name, all the data from a time capsule: a screenshot and a text.
+
+## new EntryData()
+Example: ```cs
+new PDAEncyclopedia.EntryData()
+{
+  key = "test",
+  nodes = new string[] { "test1", "subtest1" },
+  path = "test",
+  audio = new FMODAsset(),
+  kind = PDAEncyclopedia.EntryData.Kind.Encyclopedia,
+  popup = Sprite,
+  image = Texture2D,
+  hidden = false,
+  unlocked = false,
+}
+
+### key
+```cs
+string
+```
+UNKNOWN
+
+### nodes
+```cs
+string[]
+```
+It might be the path ?
+
+### path
+```cs
+string
+```
+Or this might be the path ?
+
+### audio
+```cs
+FMODAsset
+```
+The audio is the audio shown in, for example, journals/crewlogs.
+
+### kind
+```cs
+IEnumerable
+```
+Read **[up here](https://github.com/VELD-Dev/AlterraWeaponry/wiki/Documentation#kind)**.
+
+### popup
+```cs
+Sprite
+```
+The popup is the little notification that pop when you unlock blueprints and all that, get PDA data, have a new PDA Encyclopedia entry...
+
+### image
+```cs
+Texture2D
+```
+The image is the thing shown at the top of a page of some Encyclopedia entries, as creatures, some technologies, etc...
+
+### hidden
+```cs
+bool
+```
+Not sure of what it is, it may be "is the thing hidden even unlocked ?"
+
+### unlocked
+```cs
+bool
+```
+This might be wether it is defaultly unlocked or not, if not sure, do not set it in your object.
