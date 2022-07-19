@@ -112,6 +112,7 @@ new PDAEncyclopedia.EntryData()
   hidden = false,
   unlocked = false,
 }
+```
 
 ### key
 ```cs
@@ -166,3 +167,9 @@ Not sure of what it is, it may be "is the thing hidden even unlocked ?"
 bool
 ```
 This might be wether it is defaultly unlocked or not, if not sure, do not set it in your object.
+
+## PATHS
+
+### nodes
+* Research - MORE RESEARCH ON SUBFOLDERS NEEDED!
+* Survival - MORE RESEARCH ON SUBFOLDERS NEEDED!
