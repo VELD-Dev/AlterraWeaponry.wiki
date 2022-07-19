@@ -99,7 +99,8 @@ it would be insane a mod that allow you to custom Al-An [MAKE YOUR OWN AL-AN OMG
 * TimeCapsule - Well.. It's in the name, all the data from a time capsule: a screenshot and a text.
 
 ## new EntryData()
-Example: ```cs
+Example:
+```cs
 new PDAEncyclopedia.EntryData()
 {
   key = "test",
